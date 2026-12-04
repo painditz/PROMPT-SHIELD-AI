@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/></marker></defs>
+<text x="55" y="60" font-family="Arial" font-size="34" font-weight="bold" fill="#17324D">PromptShield system architecture</text>
+<line x1="370" y1="195" x2="480" y2="195" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="840" y1="195" x2="970" y2="195" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="650" y1="270" x2="650" y2="385" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1180" y1="270" x2="1180" y2="385" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="60" y="125" width="310" height="145" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="78" y="169" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Operator</text>
+<text x="78" y="205" font-family="Arial" font-size="22" fill="#17324D">Local browser</text>
+<text x="78" y="241" font-family="Arial" font-size="22" fill="#17324D">Seven Gradio tabs</text>
+<rect x="480" y="125" width="360" height="145" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="498" y="169" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Application</text>
+<text x="498" y="205" font-family="Arial" font-size="22" fill="#17324D">Workflow validation</text>
+<text x="498" y="241" font-family="Arial" font-size="22" fill="#17324D">Evidence + evaluation</text>
+<rect x="970" y="125" width="430" height="145" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="988" y="169" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Local SQLite store</text>
+<text x="988" y="205" font-family="Arial" font-size="22" fill="#17324D">Cases, policies, actual runs</text>
+<text x="988" y="241" font-family="Arial" font-size="22" fill="#17324D">Decisions and provenance</text>
+<rect x="480" y="385" width="360" height="145" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="498" y="429" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">External target session</text>
+<text x="498" y="465" font-family="Arial" font-size="22" fill="#17324D">Manual ChatGPT by default</text>
+<text x="498" y="501" font-family="Arial" font-size="22" fill="#17324D">Actual responses pasted back</text>
+<rect x="970" y="385" width="430" height="145" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="988" y="429" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Submission artifacts</text>
+<text x="988" y="465" font-family="Arial" font-size="22" fill="#17324D">JSON and CSV exports</text>
+<text x="988" y="501" font-family="Arial" font-size="22" fill="#17324D">Report, diagrams, screenshots</text>
+<text x="55" y="618" font-family="Arial" font-size="22" fill="#596675">No external model call is made by the Gradio interface itself.</text>
+</svg>

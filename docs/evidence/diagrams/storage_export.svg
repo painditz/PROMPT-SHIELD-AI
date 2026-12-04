@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/></marker></defs>
+<text x="55" y="60" font-family="Arial" font-size="34" font-weight="bold" fill="#17324D">Evidence storage and reproducible export</text>
+<line x1="370" y1="292" x2="480" y2="292" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="860" y1="255" x2="990" y2="182" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="860" y1="330" x2="990" y2="437" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1200" y1="270" x2="1200" y2="350" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="60" y="188" width="310" height="208" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="78" y="232" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Source evidence</text>
+<text x="78" y="268" font-family="Arial" font-size="22" fill="#17324D">P1 JSON and case files</text>
+<text x="78" y="304" font-family="Arial" font-size="22" fill="#17324D">Historical sanitized CSV</text>
+<text x="78" y="340" font-family="Arial" font-size="22" fill="#17324D">Judgment and screenshots</text>
+<text x="78" y="376" font-family="Arial" font-size="22" fill="#17324D">Source paths + hashes</text>
+<rect x="480" y="188" width="380" height="208" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="498" y="232" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Validated import</text>
+<text x="498" y="268" font-family="Arial" font-size="22" fill="#17324D">Parse schemas and verdicts</text>
+<text x="498" y="304" font-family="Arial" font-size="22" fill="#17324D">Keep evidence type explicit</text>
+<text x="498" y="340" font-family="Arial" font-size="22" fill="#17324D">Idempotent reconstruction</text>
+<text x="498" y="376" font-family="Arial" font-size="22" fill="#17324D">No missing answers invented</text>
+<rect x="990" y="95" width="420" height="175" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="1008" y="139" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Application SQLite</text>
+<text x="1008" y="175" font-family="Arial" font-size="22" fill="#17324D">Structured evidence records</text>
+<text x="1008" y="211" font-family="Arial" font-size="22" fill="#17324D">Stable source identity</text>
+<text x="1008" y="247" font-family="Arial" font-size="22" fill="#17324D">Linked case and policy IDs</text>
+<rect x="990" y="350" width="420" height="175" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="1008" y="394" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">Generated exports</text>
+<text x="1008" y="430" font-family="Arial" font-size="22" fill="#17324D">Results and pending worksheet</text>
+<text x="1008" y="466" font-family="Arial" font-size="22" fill="#17324D">Category + summary metrics</text>
+<text x="1008" y="502" font-family="Arial" font-size="22" fill="#17324D">Manifest + readable summary</text>
+<text x="55" y="618" font-family="Arial" font-size="22" fill="#596675">Export values are derived from saved records; software fixtures are outside experiment metrics.</text>
+</svg>

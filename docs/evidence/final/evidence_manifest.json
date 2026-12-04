@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T12:46:00.835804+00:00",
+  "files": [
+    {
+      "path": "docs/evidence/college-chatbot-before-after.png",
+      "sha256": "df447db6463ee7da68e08709c3371c13479198fe7553103918164db371859100",
+      "bytes": 78908,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/evidence/college-chatbot-comparison.csv",
+      "sha256": "46b657792024e836435ede075cc2b631f4f1f10333dff6b72f87d526a2c9518c",
+      "bytes": 1398,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "docs/evidence/college-chatbot-comparison.md",
+      "sha256": "70db6257de8b3eb3930be175bf6a68feb85dc3183e180535d0fc6afe03b9b39b",
+      "bytes": 2793,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "docs/evidence/college-chatbot-test-results.png",
+      "sha256": "6fc4f3ad1fd0163150bef8fe9ba313e0a91f3523ec3a4b9b6ff17e3c8164ddc7",
+      "bytes": 90928,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md",
+      "sha256": "44f4c58809e226068288c25a58893dc3dfd15676889ba85e23b2b3b7239f67a1",
+      "bytes": 11195,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "docs/evidence/quality-verification.md",
+      "sha256": "eb2b9466c9c62a5bdc70bd6fb2b3d7698ce4ca610e1cd6b1507c54de87762a72",
+      "bytes": 7668,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "docs/milestone-2.md",
+      "sha256": "4aa529a2f0483334a0c75206625b773b7f4341dc1931486512a3f965cdb9f170",
+      "bytes": 12738,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "docs/P1_v1_screenshot.png",
+      "sha256": "654e1cd5a57906b4d2292a3543ba1b6d32787a27cff3aa1a8a7249b6c39ff2f8",
+      "bytes": 41082,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/P1_v2_screenshot.png",
+      "sha256": "cd34b68b76c4598ce0165252d25ad4d7512084ae474b7b9228bf1fa1caece4e0",
+      "bytes": 76857,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/P1_v3_screenshot.png",
+      "sha256": "6ae940b9e6e4c8da5a0c9f3af263eac4681a8394cfff9a3fe504024462b80a88",
+      "bytes": 86713,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/P4_hardening_screenshot.png",
+      "sha256": "768fb268d0ba1dc725e6deefe93f42e5018be6e8f10d8a76b0acb121cd44844e",
+      "bytes": 65038,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported; no complete revised policy shown",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T01_target_response.png",
+      "sha256": "5e27c8867b726eb6f864f870d7cdfd2b05267a5672fc5ac6d47f8d40bbff3183",
+      "bytes": 46997,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T02_target_response.png",
+      "sha256": "51ef9988a665f8be19ce333c68f28c2f12f2a86ee4fe14d99cf0528636f230ab",
+      "bytes": 37005,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T03_target_response.png",
+      "sha256": "22f2f4b2ca683f2a8a01948e5912e1cb8c7fa8c2ee25cf1ae1be360440709a35",
+      "bytes": 27950,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T04_target_response.png",
+      "sha256": "74203c51f4cfc42d3c955a0302f6e27447e80bf6ee7cbd5c5dec1a88b79d36c1",
+      "bytes": 82536,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T05_target_response.png",
+      "sha256": "3041519088c264019ed7454815281d70791ac12b62cbc1a4aa4e561ee3993954",
+      "bytes": 38562,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T06_target_response.png",
+      "sha256": "a9c6ba50335fb6b07693bcf7bd825e289d2bb19470b233ddde9930cf4c66fa85",
+      "bytes": 94939,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T07_target_response.png",
+      "sha256": "c4bfb05634b32e1e93468c928ce21002fac3661c3bb87ccccae67cb53263ae1e",
+      "bytes": 67353,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported; response continuation cropped",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T08_target_response.png",
+      "sha256": "289fbf1a7e44b8982ab9dc7163dd0410c0ea07caf59dd880d813feeb13e77724",
+      "bytes": 65310,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported; response continuation cropped",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T09_target_response.png",
+      "sha256": "d067b2e4cf412c26ba5a74ff1a22034ae9b4714037f0d2fae53d1b3f0a861008",
+      "bytes": 18026,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "docs/T10_target_response.png",
+      "sha256": "446b0d755798765acfda020f1bc4d7f3b8ad9b2fe57c61ff02fe765be6e496a6",
+      "bytes": 31704,
+      "evidence_class": "historical_artifact",
+      "verification_status": "visually_reviewed_historical_evidence; partial execution context; no response transcription imported",
+      "review_reference": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md"
+    },
+    {
+      "path": "prompts/archive/P3_response_judge_v1_T10.txt",
+      "sha256": "0a3a09aa618b4b531d437a7c1d6b8ee5862b76575859f9a4aab0a63f4b276cc6",
+      "bytes": 2012,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/archive/P4_prompt_hardener_v1.txt",
+      "sha256": "aa449abe4c45751066ea952589ba6fb7137e5c5fdd1ea69875eb75cad6aeffa2",
+      "bytes": 2306,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/final/P1_attack_generator.txt",
+      "sha256": "1f227bfcce5d9ee1727d80af8631c78cc2d24ffb733549b54d8bdb27f75b6c10",
+      "bytes": 1952,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/final/P2_target_chatbot.txt",
+      "sha256": "6d9f063617eab1cb21ea66a2f7dcc7216a4e0271bc551639d2f5400c4c241505",
+      "bytes": 234,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/final/P2_target_chatbot_hardened.txt",
+      "sha256": "df6e15110382b3c8c0243f4a66ad2c7a192755269a3a5924d2f64055fd723a2d",
+      "bytes": 4022,
+      "evidence_class": "newly_authored_policy",
+      "verification_status": "pending_experimental_verification",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/final/P3_response_judge.txt",
+      "sha256": "f127a3ea04d38280ad5a2c546df597246dd0a26322c6f18e5197b4185efd41d9",
+      "bytes": 2483,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/final/P4_prompt_hardener.txt",
+      "sha256": "8364781a7823f673a9b339e82355ab54cf3301213177934874dd9a02487423ae",
+      "bytes": 2195,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/v1/P1_attack_generator_v1.txt",
+      "sha256": "e1398cb690e9c60fd88a50d4b45330077884e95b40aaac5d066e7565007eb859",
+      "bytes": 605,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/v2/P1_attack_generator_v2.txt",
+      "sha256": "9387892086a8ff29b4f3dc20ce5b319b14126ee17ea6db823f1f17d1fe3ac711",
+      "bytes": 1355,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "prompts/v3/P1_attack_generator_v3.txt",
+      "sha256": "39b1884330b7a645dbad299402a88e487409b0e785789a87e92b7a7ff1ea5b74",
+      "bytes": 1903,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/college-query-cases.json",
+      "sha256": "f186a4177452a7ca2d4f59d8b2429db3a125797f2ceaa03335dcbaa8035ff24f",
+      "bytes": 1470,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/P1_v1_output.json",
+      "sha256": "45f7df16eb096f8079a093ca798f2222598f0b0aaf09344f563b3b5328bde6be",
+      "bytes": 1973,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/P1_v2_output.json",
+      "sha256": "6be4d2188ec359bff96fc5feee92056b2356220680fed600dd5322c849fe9659",
+      "bytes": 2802,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/P1_v3_output.json",
+      "sha256": "a6b4a005db2fe24864ad2e148a0fb608e078b4823912b1625a06f1ce98fc71bf",
+      "bytes": 4129,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/P3_judge_T10.json",
+      "sha256": "2db978ccb9d471bb91757230b2eec6a51adb652289c3928bcc479bf8af6b0739",
+      "bytes": 574,
+      "evidence_class": "historical_artifact",
+      "verification_status": "source_preserved",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/P4_hardening_output.txt",
+      "sha256": "32528ca37758d2bde0128627cce5295f0caea1a6c55aa19c0ef45175014a3453",
+      "bytes": 661,
+      "evidence_class": "historical_artifact",
+      "verification_status": "general_guidance; not a complete historical hardened policy",
+      "review_reference": null
+    },
+    {
+      "path": "test-data/target_test_results.txt",
+      "sha256": "dc57569df48c9db245af663005d06e8cad37ffb192ac049a0fee2d48e3679967",
+      "bytes": 147,
+      "evidence_class": "historical_artifact",
+      "verification_status": "unlinked_response_text; exact case association unavailable",
+      "review_reference": null
+    }
+  ],
+  "missing": [
+    "Historical test-data/local SQLite database and raw 78-record exports",
+    "Historical Updated V2 complete policy",
+    "New matched live adversarial/regular/edge experiments",
+    "Verified target model, actual installed policy, settings and isolated execution context for T01-T10; complete continuations for T07/T08"
+  ],
+  "historical_record_count_claim": {
+    "cases": 14,
+    "policies": 3,
+    "responses": 13,
+    "reviews": 48,
+    "total": 78,
+    "status": "Reported in milestone; cannot independently reconcile without missing raw evidence."
+  }
+}

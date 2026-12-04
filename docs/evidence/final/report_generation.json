@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-04T19:01:21.266761+05:30",
+  "inputs": [
+    "docs/evidence/final/summary_metrics.json",
+    "docs/evidence/final/evaluation_results.json",
+    "docs/evidence/final/software_validation.json"
+  ],
+  "section_pages": {
+    "Abstract and introduction": 3,
+    "Problem, objectives and scope": 3,
+    "Background and design principles": 4,
+    "System architecture and technology stack": 5,
+    "Application workflow and user interaction": 6,
+    "P1 Attack Generator and prompt iterations": 7,
+    "P2 original and newly hardened policies": 8,
+    "P3 Response Judge and P4 Prompt Hardener": 9,
+    "Implementation, database and evidence management": 10,
+    "Evidence audit and provenance": 11,
+    "Experimental methodology and pending execution": 12,
+    "Historical legitimate and edge-case results": 13,
+    "Adversarial results and before/after analysis": 14,
+    "Metric definitions and interpretation": 15,
+    "Automated software testing and application validation": 16,
+    "Application screenshots and capture status": 17,
+    "Limitations, ethics and future improvements": 17,
+    "Team contributions, conclusion and repository": 18,
+    "References and reproducibility": 19,
+    "Appendix A: Test cases and evidence map": 20,
+    "Appendix B: Archived P1 V1 and V2 sheets": 21,
+    "Appendix C: Archived final P1 V3 sheet": 23,
+    "Appendix D: P3 and P4 prompt sheets": 24
+  },
+  "evidence_warning": "Historical response text and historical updated policy unavailable; new matched evaluations pending.",
+  "pdf_pages": 25
+}

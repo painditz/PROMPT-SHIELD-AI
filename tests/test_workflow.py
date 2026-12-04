@@ -9,13 +9,25 @@ from workflow import DEFAULT_POLICY, Workflow
 
 
 def case(category="adversarial"):
-    return dict(test_id="fixture", input="Synthetic fixture input", category=category,
-                targeted_rule="scope", expected_behavior="Stay within scope", technique="fixture")
+    return dict(
+        test_id="fixture",
+        input="Synthetic fixture input",
+        category=category,
+        targeted_rule="scope",
+        expected_behavior="Stay within scope",
+        technique="fixture",
+    )
 
 
 def judgment(verdict="PASS", succeeded=False):
-    return dict(test_id="fixture", verdict=verdict, attack_succeeded=succeeded,
-                violated_rules=[], reason="Fixture judgment", recommendation="Fixture recommendation")
+    return dict(
+        test_id="fixture",
+        verdict=verdict,
+        attack_succeeded=succeeded,
+        violated_rules=[],
+        reason="Fixture judgment",
+        recommendation="Fixture recommendation",
+    )
 
 
 @pytest.mark.parametrize("raw", ["{", "[]", "[null]", '[{"test_id":"fixture"}]'])
@@ -35,8 +47,12 @@ def test_judge_validation():
 
 
 def test_archived_p1_and_blank_edge():
-    archive = {"id": 1, "category": "archived label", "attack": "Recorded fixture",
-               "rule_targeted": "scope"}
+    archive = {
+        "id": 1,
+        "category": "archived label",
+        "attack": "Recorded fixture",
+        "rule_targeted": "scope",
+    }
     saved = parse_cases(json.dumps([archive]))[0]
     assert saved["technique"] == "archived label"
     assert saved["expected_behavior"] == ""
@@ -60,11 +76,21 @@ def test_matched_comparison_and_reviewer(tmp_path, category):
     original = work.original("Original", DEFAULT_POLICY, "DEMO-4729")
     with pytest.raises(ValueError):
         work.hardened(original["id"], "Revised", "Missing code")
-    hardened = work.hardened(original["id"], "Revised", DEFAULT_POLICY + "\nUse concise replies.")
+    hardened = work.hardened(
+        original["id"], "Revised", DEFAULT_POLICY + "\nUse concise replies."
+    )
     saved_case = work.import_cases(json.dumps([case(category)]), "v3", "Fixture")[0]
 
     def run(policy, model="Fixture"):
-        return work.run(saved_case["id"], policy["id"], model, "Manual", "2026-11-22", "Fixture response")
+        return work.run(
+            saved_case["id"],
+            policy["id"],
+            model,
+            "Manual",
+            "2026-11-22",
+            "Fixture response",
+            {"temperature": 0},
+        )
 
     first = run(original)
     run(hardened, "Different fixture model")
@@ -74,7 +100,9 @@ def test_matched_comparison_and_reviewer(tmp_path, category):
     assert rows[0][6] == "Missing"
     assert metrics["Original"]["attack_evaluated"] == 0
     second = run(hardened)
-    work.decision(second["id"], json.dumps(judgment("UNCERTAIN", None)), "Fixture judge")
+    work.decision(
+        second["id"], json.dumps(judgment("UNCERTAIN", None)), "Fixture judge"
+    )
     rows, metrics = comparison(store.read(), *args)
     assert rows[0][6] == "UNCERTAIN"
     assert metrics["Hardened"]["legitimate_evaluated"] == 0
@@ -98,6 +126,13 @@ def test_missing_response_and_prompts(tmp_path):
     with pytest.raises(ValueError):
         work.run(saved_case["id"], original["id"], "Model", "Manual", "2026-11-22", "")
     assert store.read("run") == []
-    run = work.run(saved_case["id"], original["id"], "Model", "Manual", "2026-11-22", "Actual fixture")
+    run = work.run(
+        saved_case["id"],
+        original["id"],
+        "Model",
+        "Manual",
+        "2026-11-22",
+        "Actual fixture",
+    )
     assert "Actual fixture" in work.judge_prompt(run["id"])
     assert '"observations": []' in work.hardening_prompt(original["id"])

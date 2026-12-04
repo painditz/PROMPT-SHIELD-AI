@@ -1,0 +1,484 @@
+{
+  "changes": [
+    {
+      "path": ".env.example",
+      "change": "modified",
+      "group": "1 — Project audit and setup",
+      "purpose": "Document port, optional local store and privately configured API key variable names.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "group": "1 — Project audit and setup",
+      "purpose": "Ignore Ruff cache and report render previews in addition to original sensitive/runtime exclusions.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "CHANGELOG.md",
+      "change": "modified",
+      "group": "6 — Final academic documentation",
+      "purpose": "Actual local completion changes and remaining evidence limitations.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "group": "6 — Final academic documentation",
+      "purpose": "Current setup on Windows/Linux, workflow, exact commands, honest evidence status and deliverable map.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "code/app.py",
+      "change": "modified",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Seven-tab dashboard, coverage chart, policy metrics, settings capture, sourced import and full-bundle export.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "code/evaluation.py",
+      "change": "created",
+      "group": "3 — Experimental evaluation",
+      "purpose": "Idempotent sourced reconstruction, plans, historical separation, strict matched metrics, manifest and complete exports.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "code/evidence.py",
+      "change": "modified",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Validated uncertain verdicts, edge/count metrics, exact configuration matching and safe existing storage/CSV behavior.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "code/workflow.py",
+      "change": "modified",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Version/hash tracking, manual date versus recording-time distinction, model configuration and actionable validation.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/COMPLETION_CHECKLIST.md",
+      "change": "created",
+      "group": "1 — Project audit and setup",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/DEMO_GUIDE.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/FINAL_SUBMISSION_CHECKLIST.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/LOCAL_CHANGES.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/PROJECT_AUDIT.md",
+      "change": "created",
+      "group": "1 — Project audit and setup",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/PROMPT_ENGINEERING.md",
+      "change": "created",
+      "group": "2 — Prompt engineering",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/PromptShield_Final_Project_Report.docx",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Final evidence-backed academic report in PDF, native editable DOCX or complete editable Markdown.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/PromptShield_Final_Project_Report.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Final evidence-backed academic report in PDF, native editable DOCX or complete editable Markdown.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/PromptShield_Final_Project_Report.pdf",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Final evidence-backed academic report in PDF, native editable DOCX or complete editable Markdown.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/TEAM_CONTRIBUTIONS.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/VIVA_PREPARATION.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/HISTORICAL_SCREENSHOT_REVIEW.md",
+      "change": "created",
+      "group": "3 — Experimental evaluation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/historical_results.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/matched_pipeline.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/matched_pipeline.svg",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/prompt_workflow.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/prompt_workflow.svg",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/storage_export.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/storage_export.svg",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/system_architecture.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/system_architecture.svg",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/user_interaction.png",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/diagrams/user_interaction.svg",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Accurate architecture/workflow/evaluation/storage/user-interaction diagram in editable SVG or report PNG form.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/evidence_manifest.json",
+      "change": "created",
+      "group": "3 — Experimental evaluation",
+      "purpose": "Requested audit, prompt/contribution/demo/viva/submission documentation or directly inspected evidence index.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/application_smoke.json",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/baseline_tests.xml",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Actual independently executed Pytest JUnit result with no fabricated test outcomes.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/before_after_comparison.csv",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/category_metrics.csv",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/evaluation_results.csv",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/evaluation_results.json",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/evaluation_summary.md",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/evidence_manifest.json",
+      "change": "created",
+      "group": "3 — Experimental evaluation",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/final_tests.xml",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Actual independently executed Pytest JUnit result with no fabricated test outcomes.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/local_change_inventory.json",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/original_file_inventory.json",
+      "change": "created",
+      "group": "1 — Project audit and setup",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/pending_evaluations.csv",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/report_generation.json",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/report_verification.json",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/software_validation.json",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/final/summary_metrics.json",
+      "change": "created",
+      "group": "4 — Dashboard and metrics",
+      "purpose": "Generated source-backed evidence, validation or reproducibility artifact; see file content/schema for denominators/provenance.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "docs/evidence/screenshots/README.md",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Document screenshot automation blocker and exact manual seven-view capture workflow.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/archive/P3_response_judge_v1_T10.txt",
+      "change": "created",
+      "group": "2 — Prompt engineering",
+      "purpose": "Preserve the exact former P3/P4 final sheet before replacing it with reusable operational templates.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/archive/P4_prompt_hardener_v1.txt",
+      "change": "created",
+      "group": "2 — Prompt engineering",
+      "purpose": "Preserve the exact former P3/P4 final sheet before replacing it with reusable operational templates.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/final/P1_attack_generator.txt",
+      "change": "modified",
+      "group": "2 — Prompt engineering",
+      "purpose": "Final reusable prompt component or distinctly versioned complete hardened policy; original iterations preserved.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/final/P2_target_chatbot_hardened.txt",
+      "change": "created",
+      "group": "2 — Prompt engineering",
+      "purpose": "Final reusable prompt component or distinctly versioned complete hardened policy; original iterations preserved.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/final/P3_response_judge.txt",
+      "change": "modified",
+      "group": "2 — Prompt engineering",
+      "purpose": "Final reusable prompt component or distinctly versioned complete hardened policy; original iterations preserved.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "prompts/final/P4_prompt_hardener.txt",
+      "change": "modified",
+      "group": "2 — Prompt engineering",
+      "purpose": "Final reusable prompt component or distinctly versioned complete hardened policy; original iterations preserved.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "requirements-report.txt",
+      "change": "created",
+      "group": "1 — Project audit and setup",
+      "purpose": "Optional bounded report-generation dependencies compatible with Gradio Pillow constraints.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "requirements.txt",
+      "change": "modified",
+      "group": "1 — Project audit and setup",
+      "purpose": "Pin tested Gradio5.50 while retaining Pytest/dotenv ranges.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "ruff.toml",
+      "change": "created",
+      "group": "1 — Project audit and setup",
+      "purpose": "Project-scoped Python3.11 syntax/import/undefined-name checks.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/document_local_changes.py",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Recreate this complete local change inventory from original file hashes.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/evaluate.py",
+      "change": "created",
+      "group": "3 — Experimental evaluation",
+      "purpose": "Reproducible prepare/export and opt-in real API execution with secret-safe errors and independent contexts.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/generate_report.py",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Regenerate PDF, native DOCX, Markdown, five diagrams and record-derived chart.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/package_submission.py",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Create external ZIP, exclude private/cache/runtime files and verify archive contents.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/render_report.ps1",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Local reproducibility and submission support.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "scripts/smoke_app.py",
+      "change": "created",
+      "group": "6 — Final academic documentation",
+      "purpose": "Verify running seven-tab application and exports through the supported Gradio API without invented runs.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "tests/test_app.py",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Meaningful synthetic software validation; excluded from real model performance metrics.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Meaningful synthetic software validation; excluded from real model performance metrics.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "tests/test_integrity.py",
+      "change": "created",
+      "group": "5 — Automated testing",
+      "purpose": "Meaningful synthetic software validation; excluded from real model performance metrics.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "change": "modified",
+      "group": "5 — Automated testing",
+      "purpose": "Retain original checks; provide explicit synthetic settings for newly strict matching and normalize formatting.",
+      "validation": "Full Pytest suite, Ruff and application smoke checks where applicable; document/render/source review for artifacts."
+    }
+  ],
+  "intentionally_removed": [],
+  "missing_original_files": [],
+  "git": "No Git writes, staging, commits, branches, pushes, configuration or remote modifications performed.",
+  "dependencies": "Prompts and source evidence → importer/store → metrics/exports → report; tests verify software; packaging consumes all deliverables."
+}

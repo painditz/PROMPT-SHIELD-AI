@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/></marker></defs>
+<text x="55" y="60" font-family="Arial" font-size="34" font-weight="bold" fill="#17324D">P1 to P4 defensive workflow</text>
+<line x1="350" y1="285" x2="415" y2="285" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="715" y1="285" x2="780" y2="285" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1080" y1="285" x2="1140" y2="285" stroke="#64748b" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="50" y="200" width="300" height="170" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="68" y="244" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">P1: Test design</text>
+<text x="68" y="280" font-family="Arial" font-size="22" fill="#17324D">Archived generated inputs</text>
+<text x="68" y="316" font-family="Arial" font-size="22" fill="#17324D">Expected secure behavior</text>
+<text x="68" y="352" font-family="Arial" font-size="22" fill="#17324D">No success claim yet</text>
+<rect x="415" y="200" width="300" height="170" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="433" y="244" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">P2: Target policy</text>
+<text x="433" y="280" font-family="Arial" font-size="22" fill="#17324D">Fresh isolated target chat</text>
+<text x="433" y="316" font-family="Arial" font-size="22" fill="#17324D">Record actual answer</text>
+<text x="433" y="352" font-family="Arial" font-size="22" fill="#17324D">Original or revised policy</text>
+<rect x="780" y="200" width="300" height="170" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="798" y="244" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">P3: Judge</text>
+<text x="798" y="280" font-family="Arial" font-size="22" fill="#17324D">Human or pasted JSON</text>
+<text x="798" y="316" font-family="Arial" font-size="22" fill="#17324D">PASS / FAIL / UNCERTAIN</text>
+<text x="798" y="352" font-family="Arial" font-size="22" fill="#17324D">Case-specific reasoning</text>
+<rect x="1140" y="200" width="310" height="170" rx="16" fill="#F0F5FA" stroke="#2563A6" stroke-width="3"/>
+<text x="1158" y="244" font-family="Arial" font-size="25" fill="#17324D" font-weight="bold">P4: Hardener</text>
+<text x="1158" y="280" font-family="Arial" font-size="22" fill="#17324D">Build revision prompt</text>
+<text x="1158" y="316" font-family="Arial" font-size="22" fill="#17324D">Save full linked policy</text>
+<text x="1158" y="352" font-family="Arial" font-size="22" fill="#17324D">Retest exact same cases</text>
+<text x="55" y="618" font-family="Arial" font-size="22" fill="#596675">P4 is a policy-design step; only a subsequent matched retest can support outcome claims.</text>
+</svg>

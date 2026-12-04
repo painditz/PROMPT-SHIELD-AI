@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-04 — Local completion and evidence integrity
+
+- Preserved archived prompt iterations and historical experiment files. Added a complete, explicitly new Hardened V3 policy; the missing historical Updated V2 policy is not reconstructed or relabeled.
+- Cleaned the operational P1 V3 sheet and introduced reusable P3/P4 V2 prompt sheets, keeping original P3/P4 sheets in prompts/archive/.
+- Added provenance-preserving, idempotent preparation of supported case records, separate historical verdict summaries, a two-policy evaluation plan, hashes, pending worksheets, shared metrics, and final JSON/CSV evidence exports.
+- Added an optional explicitly executed API runner with isolated contexts, environment credentials, actual response metadata, and exact-disclosure checks. No model response or security improvement is assumed from software fixtures or policy text.
+- Improved the seven-tab Gradio presentation and reporting while preserving the manual workflow. Added meaningful automated checks for new data and metric behavior.
+- Added prompt-engineering, contribution-verification, demonstration, and viva documentation. Updated setup, evaluation, export, evidence-limit, and review instructions.
+- Prepared final academic reporting, genuine application captures, audit/checklist records, and clean local submission packaging. The final checklist and local-change inventory record actual verification and any remaining blockers.
+- All work is local. No Git staging, commits, branches, pushes, configuration changes, or remote modifications were performed.
+
 ## 2026-11-24 — College chatbot evaluation
 
 - Reconciled the three-query export with the local database and preserved a private six-case baseline snapshot.

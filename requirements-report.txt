@@ -1,0 +1,6 @@
+-r requirements.txt
+reportlab>=4,<5
+python-docx>=1.1,<2
+pypdf>=5,<6
+pymupdf>=1.24,<1.27
+Pillow>=10,<12

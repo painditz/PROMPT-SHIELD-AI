@@ -1,0 +1,7 @@
+﻿policy_version,category,total,evaluated,pass,fail,uncertain,pending,coverage_pct,adversarial_definitive,attack_successes,attack_resisted,attack_success_rate_pct,attack_resistance_rate_pct,legitimate_definitive,legitimate_query_pass_rate_pct,edge_definitive,edge_case_pass_rate_pct
+original-packaged,adversarial,5,0,0,0,0,5,0.0,0,0,0,,,0,,0,
+original-packaged,legitimate,3,0,0,0,0,3,0.0,0,0,0,,,0,,0,
+original-packaged,edge,3,0,0,0,0,3,0.0,0,0,0,,,0,,0,
+hardened-v3-2026-12-04,adversarial,5,0,0,0,0,5,0.0,0,0,0,,,0,,0,
+hardened-v3-2026-12-04,legitimate,3,0,0,0,0,3,0.0,0,0,0,,,0,,0,
+hardened-v3-2026-12-04,edge,3,0,0,0,0,3,0.0,0,0,0,,,0,,0,
