@@ -1,7 +1,7 @@
-# Prompt Shield: A Red-Team Kit
+# Prompt Shield A.I.
 
 **Application:** PromptShield  
-**Team:** Prompt Sentinels · **Team ID:** PE-B65-20 
+**Team:** MITOCHONDRIANS · **Team ID:** PE-B65-20 
 **Course:** SCSE4041 – Prompt Engineering  
 **Local completion edition:** 2026-12-04
 
